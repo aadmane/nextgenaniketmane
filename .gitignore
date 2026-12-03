@@ -1,0 +1,4 @@
+# Ignore local school attendance project & private student/teacher datasets
+pm shree school ganori web page/
+.DS_Store
+Thumbs.db

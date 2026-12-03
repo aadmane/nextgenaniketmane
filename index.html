@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXTGEN BY ANIKET | Web, App, Software &amp; AI Solutions</title>
+  <meta
+    name="description"
+    content="NEXTGEN BY ANIKET — Freelance Full-Stack Developer &amp; AI Engineer specializing in Web Development, Application Development, Software Development, AI Integration, AI-Based Applications, Websites, and Custom Dashboards."
+  />
+  <meta property="og:title" content="NEXTGEN BY ANIKET | Web, App, Software &amp; AI Solutions" />
+  <meta
+    property="og:description"
+    content="Building scalable websites, mobile apps, custom software, AI integrations, and real-time analytics dashboards for modern businesses."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="NEXTGEN BY ANIKET Home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">
+          <span class="brand-name">NEXTGEN</span>
+          <span class="brand-sub">BY ANIKET</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#tech-stack">Tech Stack</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Hire Me</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#tech-stack">Tech Stack</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-primary">Start a Project</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Freelance &amp; Custom Software Projects
+          </div>
+
+          <h1>
+            Building <span class="gradient-text">Next-Gen</span> Web, Mobile &amp; AI-Powered Software.
+          </h1>
+
+          <p class="hero-lead">
+            Hi, I&rsquo;m <strong>Aniket Mane</strong> — founder of <strong>NEXTGEN BY ANIKET</strong>.
+            I help startups and businesses launch high-converting websites, scalable web &amp; mobile applications,
+            custom software, AI integrations, and real-time analytics dashboards.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+            <a href="#projects" class="btn btn-secondary">Explore My Work</a>
+          </div>
+
+          <div class="hero-links" aria-label="Quick Contact &amp; Social Profiles">
+            <a href="https://github.com/aadmane" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/aniket-mane-b535b6285" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:aniketmane1907@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              aniketmane1907@gmail.com
+            </a>
+            <a href="tel:+919075703080" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 9075703080
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Showcase Card -->
+        <div class="hero-visual reveal">
+          <div class="profile-3d-stage">
+            <div class="float-badge float-top" aria-hidden="true">
+              <span class="float-dot"></span> AI &amp; OpenCV Systems
+            </div>
+            <div class="float-badge float-bottom" aria-hidden="true">
+              <span class="float-dot"></span> Full-Stack &amp; Dashboards
+            </div>
+            <div class="profile-card tilt-card" data-tilt>
+              <div class="card-glare" aria-hidden="true"></div>
+              <div class="profile-media">
+                <img
+                  src="assets/aniket-profile.jpg"
+                  alt="Aniket Mane — Founder of NEXTGEN BY ANIKET"
+                  width="640"
+                  height="640"
+                  fetchpriority="high"
+                />
+                <div class="profile-overlay">
+                  <span class="profile-name">Aniket Mane</span>
+                  <span class="profile-role">Founder &bull; Full-Stack &amp; AI Developer</span>
+                </div>
+              </div>
+              <div class="hero-metrics">
+                <div class="metric-box">
+                  <span class="metric-val">7+</span>
+                  <span class="metric-lbl">Core Services</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-val">7+</span>
+                  <span class="metric-lbl">Projects Built</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-val">AI + UI</span>
+                  <span class="metric-lbl">Modern Stack</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Client Trust Strip -->
+      <div class="container trust-strip reveal">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#9889;</span>
+          <span>Fast Production Delivery</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#129302;</span>
+          <span>Custom AI &amp; Automation</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#128202;</span>
+          <span>Real-Time BI Dashboards</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#128737;</span>
+          <span>100% Source Code Ownership</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">What I Offer</span>
+          <h2>End-to-End Digital &amp; AI Engineering Services</h2>
+          <p>
+            From sleek marketing websites to intelligent AI-powered software and executive dashboards,
+            every solution is engineered for speed, reliability, and business growth.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+            </div>
+            <h3>Web Development &amp; Websites</h3>
+            <p>
+              High-performing business websites, landing pages, SaaS web apps, and e-commerce platforms
+              crafted with responsive design, SEO best practices, and fast load times.
+            </p>
+            <ul class="tag-list">
+              <li>Website Creation</li>
+              <li>Web Apps</li>
+              <li>SEO &amp; Performance</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <h3>Application &amp; Software Development</h3>
+            <p>
+              Cross-platform mobile apps (Android &amp; iOS) and custom desktop or cloud software
+              tailored to automate your operations, bookings, inventory, and workflows.
+            </p>
+            <ul class="tag-list">
+              <li>Mobile Apps</li>
+              <li>Custom Software</li>
+              <li>REST / GraphQL APIs</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3>AI Integration &amp; AI-Based Apps</h3>
+            <p>
+              Integrate OpenAI, Gemini, and custom LLMs into your product—AI customer chatbots,
+              document analyzers, smart search (RAG), and automated business pipelines.
+            </p>
+            <ul class="tag-list">
+              <li>AI Integration</li>
+              <li>AI-Based Apps</li>
+              <li>Chatbots &amp; RAG</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3>Dashboard Creation &amp; Analytics</h3>
+            <p>
+              Interactive admin panels, KPI trackers, and real-time business intelligence dashboards
+              that turn raw database metrics into clear, actionable visual insights.
+            </p>
+            <ul class="tag-list">
+              <li>KPI Dashboards</li>
+              <li>Admin Panels</li>
+              <li>Data Visualization</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Portfolio Showcase</span>
+          <h2>Featured Solutions &amp; Case Studies</h2>
+          <p>
+            Explore solution architectures across AI applications, real-time dashboards, custom software, and mobile apps.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Health</button>
+          <button type="button" class="filter-btn" data-filter="dashboard" role="tab" aria-selected="false">Dashboards</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Websites &amp; Portals</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="dashboard ai web">
+            <div class="project-badge">Dashboard &amp; AI Lab Tracker</div>
+            <h3>HP AI Maha Shala — Central Session Dashboard</h3>
+            <p>
+              Maharashtra-wide HP AI Lab session tracker (Pune, Nagpur, Mumbai, Sambhajinagar) featuring
+              KPI cards, 5 Chart.js visualizations, lab comparisons, and 493+ session records.
+            </p>
+            <ul class="tag-list">
+              <li>HTML / JS</li>
+              <li>Chart.js</li>
+              <li>KPI Analytics</li>
+              <li>Dark / Light UI</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://aadmane.github.io/hp-ai-lab-session-tracker/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/hp-ai-lab-session-tracker" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="hpai">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai web">
+            <div class="project-badge">AI-Based Application</div>
+            <h3>PCOS CARE+ AI — Health Companion</h3>
+            <p>
+              100% free, privacy-first, multilingual (Marathi, Hindi, English) PCOS health companion
+              with guided user flows and a Python FastAPI backend.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Multilingual AI</li>
+              <li>REST API</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://pcos-care-plus-ai.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/pcod" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="pcod">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-badge">Website Creation</div>
+            <h3>PM SHRI ZPHS Ganori — Official Web Portal</h3>
+            <p>
+              Official portal for PM SHRI Zilla Parishad Prashala, Ganori showcasing 10 modern labs
+              (AI, Robotics, Astronomy), 22 faculty profiles, and 2 years of school activities.
+            </p>
+            <ul class="tag-list">
+              <li>JavaScript</li>
+              <li>Responsive Web</li>
+              <li>Institutional Portal</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://aadmane.github.io/zphs-ganori/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/zphs-ganori" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="zphs">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dashboard web">
+            <div class="project-badge">Dashboard Creation</div>
+            <h3>LLF | M&amp;E Field Visit Dashboard</h3>
+            <p>
+              Monitoring &amp; Evaluation (M&amp;E) Phase 1 field visit tracker dashboard designed to
+              visualize field visit pipelines and structured Excel tracking data.
+            </p>
+            <ul class="tag-list">
+              <li>HTML / JS</li>
+              <li>Data Visualization</li>
+              <li>M&amp;E Pipeline</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://aadmane.github.io/-HEI-Pipeline/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/-HEI-Pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="hei">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dashboard web">
+            <div class="project-badge">Dashboard Creation</div>
+            <h3>Process Rubrics &amp; Tech Pathway Dashboard</h3>
+            <p>
+              Interactive evaluation dashboard built to track process rubrics, assessment criteria,
+              and technology pathway progression in one clean interface.
+            </p>
+            <ul class="tag-list">
+              <li>HTML / CSS / JS</li>
+              <li>Interactive UI</li>
+              <li>Rubric Analytics</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://aadmane.github.io/rubric/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/rubric" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="rubric">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-badge">Website Creation</div>
+            <h3>Azure Vivant — Brand &amp; Showcase Website</h3>
+            <p>
+              Modern, media-rich brand website featuring curated photography galleries, video
+              showcases, custom CSS styling, and interactive client-side navigation.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript</li>
+              <li>Custom Domain Ready</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://aadmane.github.io/AzureVivant/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Live Demo
+              </a>
+              <a href="https://github.com/aadmane/AzureVivant" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm view-case-btn" data-project="azure">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai web">
+            <div class="project-badge">AI Biometric &amp; Flask System</div>
+            <h3>PM SHRI Smart AI Biometric Attendance System</h3>
+            <p>
+              Full-stack Flask &amp; OpenCV biometric attendance system using Haar Cascade + LBPH
+              face recognition, RTSP CCTV classroom streaming, real-time voice feedback, and class-wise Excel (.xlsx) exports.
+            </p>
+            <ul class="tag-list">
+              <li>Python / Flask</li>
+              <li>OpenCV LBPH</li>
+              <li>RTSP CCTV</li>
+              <li>pyttsx3 TTS</li>
+              <li>OpenPyXL</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm view-case-btn" data-project="faceattendance">
+                View Architecture
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section" id="tech-stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technology Stack</span>
+          <h2>Modern Tools for Reliable Execution</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <h3>Frontend &amp; Dashboards</h3>
+            <div class="pill-wrap">
+              <span>HTML5 / CSS3</span>
+              <span>JavaScript / TypeScript</span>
+              <span>React</span>
+              <span>Next.js</span>
+              <span>Tailwind CSS</span>
+              <span>Chart.js / Recharts</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <h3>Backend &amp; Software</h3>
+            <div class="pill-wrap">
+              <span>Node.js / Express</span>
+              <span>Python / FastAPI</span>
+              <span>REST &amp; GraphQL</span>
+              <span>PostgreSQL</span>
+              <span>MongoDB</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <h3>AI Integration &amp; Mobile</h3>
+            <div class="pill-wrap">
+              <span>OpenAI / Gemini APIs</span>
+              <span>LangChain / RAG</span>
+              <span>AI Agents &amp; Automation</span>
+              <span>Flutter / React Native</span>
+              <span>Docker &amp; Cloud</span>
+              <span>Git &amp; CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Process Section -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">How We Work</span>
+          <h2>Simple, Transparent 4-Step Delivery</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>Discovery &amp; Scope</h3>
+            <p>We discuss your business goals, target users, required features, and timeline in a free call.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Design &amp; Architecture</h3>
+            <p>I design clean UI wireframes, database schemas, and AI/API architecture for your approval.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Build &amp; Integrate</h3>
+            <p>Agile development with regular demos—web, app, software, AI features, and dashboards.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3>Launch &amp; Support</h3>
+            <p>Thorough testing, cloud deployment, source code handover, and post-launch maintenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-kicker">Let&rsquo;s Build Together</span>
+          <h2>Have a Project in Mind?</h2>
+          <p>
+            Whether you need a sleek business website, a custom mobile app, an AI-powered tool,
+            or an analytics dashboard—let&rsquo;s turn your idea into production software.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:aniketmane1907@gmail.com" class="contact-value">aniketmane1907@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="aniketmane1907@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a href="tel:+919075703080" class="contact-value">+91 9075703080</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="9075703080" aria-label="Copy phone number">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/aadmane" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  github.com/aadmane
+                </a>
+              </div>
+              <a href="https://github.com/aadmane" target="_blank" rel="noopener noreferrer" class="copy-btn">Visit</a>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/aniket-mane-b535b6285"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-value"
+                >
+                  linkedin.com/in/aniket-mane-b535b6285
+                </a>
+              </div>
+              <a
+                href="https://www.linkedin.com/in/aniket-mane-b535b6285"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="copy-btn"
+              >
+                Connect
+              </a>
+            </div>
+          </div>
+
+          <div class="quick-whatsapp">
+            <a
+              href="https://wa.me/919075703080?text=Hi%20Aniket%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20NEXTGEN%20BY%20ANIKET."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="inquiry-form" novalidate>
+          <h3>Send a Project Inquiry</h3>
+
+          <div class="form-group">
+            <label for="client-name">Your Name</label>
+            <input type="text" id="client-name" name="name" placeholder="e.g. Rahul Sharma" required autocomplete="name" />
+          </div>
+
+          <div class="form-group">
+            <label for="client-email">Email Address</label>
+            <input type="email" id="client-email" name="email" placeholder="you@company.com" required autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="service-type">Service Needed</label>
+            <select id="service-type" name="service" required>
+              <option value="">Select a service...</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Website Creation">Website Creation</option>
+              <option value="Application Development">Application Development (Mobile/Web)</option>
+              <option value="Software Development">Custom Software Development</option>
+              <option value="AI Integration">AI Integration</option>
+              <option value="AI-Based Application">AI-Based Application</option>
+              <option value="Dashboard Creation">Dashboard Creation &amp; Analytics</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="project-brief">Project Details</label>
+            <textarea
+              id="project-brief"
+              name="brief"
+              rows="4"
+              placeholder="Tell me briefly about your project, goals, and timeline..."
+              required
+            ></textarea>
+          </div>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry via Email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> <strong>NEXTGEN BY ANIKET</strong>. Built with precision &amp; modern web standards.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/aadmane" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/aniket-mane-b535b6285" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Dialog Modal for Case Studies -->
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <span class="project-badge" id="dialog-badge">Category</span>
+        <button type="button" class="icon-btn" id="dialog-close" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 id="dialog-title">Project Title</h3>
+      <div class="dialog-section">
+        <h4>The Challenge</h4>
+        <p id="dialog-problem"></p>
+      </div>
+      <div class="dialog-section">
+        <h4>The Solution</h4>
+        <p id="dialog-solution"></p>
+      </div>
+      <div class="dialog-section">
+        <h4>Key Deliverables &amp; Impact</h4>
+        <ul id="dialog-deliverables" class="deliverables-list"></ul>
+      </div>
+      <div class="dialog-footer">
+        <a href="#contact" class="btn btn-primary" id="dialog-cta">Build Something Similar</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
