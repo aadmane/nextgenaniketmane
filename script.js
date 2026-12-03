@@ -301,4 +301,31 @@
       });
     });
   }
+
+  // 10. Navbar Active Link Highlighting on Scroll
+  const navLinks = document.querySelectorAll(".nav-desktop a[href^='#']");
+  const sections = Array.from(navLinks)
+    .map((link) => {
+      const id = link.getAttribute("href");
+      return id ? document.querySelector(id) : null;
+    })
+    .filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length > 0) {
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = `#${entry.target.id}`;
+            navLinks.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === id);
+            });
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+
+    sections.forEach((section) => navObserver.observe(section));
+  }
 })();
